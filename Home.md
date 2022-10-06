@@ -1,3 +1,4 @@
+USAGE:
 1. This plug-in is used to parse the signal of hardware remote control, so please prepare a set of remote control and receiver hardware that supports Serial-BUS protocol before use.
 2. Open your computer's device manager and check the receiver's port number.
 3. **OpenComm**.Enter the port number and baud rate.
